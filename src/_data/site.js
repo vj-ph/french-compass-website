@@ -7,8 +7,8 @@ const books = [
     description: "123 exercices pratiques et 11 examens blancs pour préparer les deux épreuves.",
     focus: "Oral + écrit",
     thumbnail: "tcf_irn_b1_speaking_writing.jpg",
-    paperback: { asin: "B0H5M2V456", price: "8,55 €", store: "amazon.fr" },
-    ebook: { asin: "B0H5M4H6W8", price: "3,99 €", store: "amazon.fr" }
+    paperback: { asin: "B0H5M2V456", price: "8,55 €", store: "amazon.fr", url: "https://amzn.eu/d/0geEq608" },
+    ebook: { asin: "B0H5M4H6W8", price: "3,99 €", store: "amazon.fr", url: "https://amzn.eu/d/0e9h7g33" }
   },
   {
     exam: "TCF IRN",

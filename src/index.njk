@@ -41,8 +41,8 @@ permalink: "{{ locale.url }}"
           <p class="book-meta">{{ copy[book.market] }} · {{ focus }}</p>
           <h3>{{ book.title }}</h3><p>{{ book.description }}</p>
           <div class="book-footer">
-            <a class="purchase-link" href="https://www.{{ book.paperback.store }}/dp/{{ book.paperback.asin }}" target="_blank" rel="noopener noreferrer"><span>{{ copy.paperback }}</span><strong>{{ book.paperback.price }}</strong></a>
-            <a class="purchase-link purchase-link-ebook" href="https://www.{{ book.ebook.store }}/dp/{{ book.ebook.asin }}" target="_blank" rel="noopener noreferrer"><span>{{ copy.kindle }}</span><strong>{{ book.ebook.price }}</strong></a>
+            <a class="purchase-link" href="{{ book.paperback.url or ('https://www.' + book.paperback.store + '/dp/' + book.paperback.asin) }}" target="_blank" rel="noopener noreferrer"><span>{{ copy.paperback }}</span><strong>{{ book.paperback.price }}</strong></a>
+            <a class="purchase-link purchase-link-ebook" href="{{ book.ebook.url or ('https://www.' + book.ebook.store + '/dp/' + book.ebook.asin) }}" target="_blank" rel="noopener noreferrer"><span>{{ copy.kindle }}</span><strong>{{ book.ebook.price }}</strong></a>
           </div>
         </div>
       </article>
