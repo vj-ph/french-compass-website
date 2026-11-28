@@ -34,7 +34,7 @@ permalink: "{{ locale.url }}"
     <div class="section-heading"><p class="eyebrow">{{ copy.catalogEyebrow }}</p><h2>{{ copy.catalogTitle }}</h2><p>{{ copy.catalogCopy }}</p></div>
     <div class="book-grid">
       {% for book in site.books %}
-      {% set focus = copy.combined if book.focus == 'Oral + écrit' else (copy.speaking if book.focus == 'Expression orale' else copy.writing) %}
+      {% set focus = copy.combined if book.focus == 'Oral + écrit' else (copy.speaking if book.focus == 'Expression orale' else (copy.listening if book.focus == 'Compréhension orale' else copy.writing)) %}
       <article class="book-card">
         <img class="book-cover" src="/assets/thumbnails/{{ book.thumbnail }}" alt="{{ copy.coverAlt }} {{ book.title }}" width="400" height="600" loading="lazy">
         <div class="book-content">
